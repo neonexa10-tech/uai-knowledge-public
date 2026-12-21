@@ -1,0 +1,9 @@
+*
+!.gitignore
+!README.md
+!manifest.json
+!manifest.sig
+!snapshots/
+!snapshots/*.json
+!updates/
+!updates/*.json
